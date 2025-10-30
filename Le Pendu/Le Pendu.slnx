@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Le Pendu/Le Pendu.vcxproj" Id="2c942824-0029-4f40-969c-3b57f753b8b4" />
+</Solution>
