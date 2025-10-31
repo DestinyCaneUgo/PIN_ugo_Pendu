@@ -6,7 +6,7 @@
 #include <time.h>
 
 int main() {
-    char* mots[] = { "lorenzo", "blaireau", "foutriquet", "flibustier", "excommunié", "hérétique", "truand" };
+    char* mots[] = { "lorenzo", "blaireau", "foutriquet", "flibustier", "excommunie", "heretique", "truand" };
     int nbMots = sizeof(mots) / sizeof(mots[0]);
     char rejouer = 'o';
 
